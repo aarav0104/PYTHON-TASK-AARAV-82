@@ -1,0 +1,12 @@
+
+The output shows that a Flask web application is running on your local computer. 
+The message “Debugger is active!” means that the application is in debug mode,
+which helps developers find errors and make changes easily.
+The debugger PIN is displayed to ensure that only authorized users can access debugging features.
+The lines that follow are requests made by your browser to the server.
+Each request includes information like the time it was made and the type of request.
+The “GET /” request means you opened the main page, and the server responded successfully with a “200” status code.
+The “GET /favicon.ico” request shows that the browser tried to load a small icon but couldn’t find it, resulting in a “404” error.
+Later, requests to “/home” and “/about” also returned “200”, meaning those pages loaded without any issues.
+This output is useful for developers to see how the server is handling requests. 
+It helps them understand what is working and what needs fixing.
